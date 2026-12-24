@@ -5,248 +5,248 @@
     <link>https://www.v2ex.com</link>
     <description>V2EX 精选帖子每日摘要 - 自动抓取热门内容，AI 智能总结</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:05:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:12:28 GMT</lastBuildDate>
     <generator>V2EX Daily Digest RSS Generator</generator>
     <atom:link href="https://zero469.github.io/v2ex-daily-digest/v2ex-digest.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[🔥 全站热门] 你们真的分得清 ai 的强弱吗?</title>
-      <link>https://www.v2ex.com/t/1266813</link>
-      <description>帖子围绕“普通用户是否真能感知 AI 模型强弱”展开激烈讨论。支持“差距明显”的人认为，高阶模型在复杂编程、业务理解、异常定位、上下文约束和纠错能力上会迅速拉开差距，尤其在真实生产环境中体验强烈；而认为“差距不大”的观点则集中在日常轻量任务里，不同模型往往都能完成需求。讨论里还延伸出“双盲测试”“模型口癖”“提示词详细程度”等有意思的话题，本质上是在讨论：AI 能力差异究竟是客观存在，还是用户经验与场景差异造成的主观感受。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266813</guid>
-      <pubDate>Wed, 23 Dec 2026 00:31:00 GMT</pubDate>
-      <author>BruceXu</author>
+      <title>[🔥 全站热门] A6API：每天可领 1000 万 token，万家商家比价，留言 ID 再加 1000 万</title>
+      <link>https://www.v2ex.com/t/1266936</link>
+      <description>这是一则典型的“免费额度拉新”型 AI API 平台推广帖。A6API 主打“每天可领 1000 万 token”和多模型比价，楼主通过评论区按 ID 手动发放额外额度，迅速带动了大量互动。讨论重点并不只是白嫖额度，更反映出开发者对 AI API 聚合平台的真实关注点：模型稳定性、调用速度、免费额度限制以及性价比。有用户反馈 Gemini 体验不错，也有人指出“300 次调用限制”导致 token 实际难以用完，能帮助读者了解这类平台在真实使用中的优缺点。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1266936</guid>
+      <pubDate>Wed, 23 Dec 2026 05:42:00 GMT</pubDate>
+      <author>sengchuary</author>
     </item>
     <item>
-      <title>[🔥 全站热门] 2026 年快结束了，大家今年买到最值的东西是什么？</title>
-      <link>https://www.v2ex.com/t/1266615</link>
-      <description>这个“年度最值购买”帖里，真正有意思的不只是消费清单，而是 2026 年技术人生活方式的切面：AI 订阅（Claude、Gemini、GPT Plus）首次和路由器、NAS、键盘并列成为“生产力刚需”；二手家电、原产地水果、洗碗机、计时器等低成本改善生活的小物件，也获得了不输数码产品的高评价。评论里还能看到“土区订阅”“智能分流”“设备置换”等典型互联网用户生态，既有折腾精神，也透露出越来越务实的消费取向。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266615</guid>
-      <pubDate>Tue, 22 Dec 2026 05:35:00 GMT</pubDate>
-      <author>nagori</author>
+      <title>[🔥 全站热门] 两个月前还在劝大家别换车，昨天老婆给我换了辆 SU7</title>
+      <link>https://www.v2ex.com/t/1266945</link>
+      <description>楼主两个月前还在理性分析“别急着换车”，转头却被老婆直接安排了一辆小米 SU7，强烈反差让帖子瞬间变成大型“真香”现场。评论区一边调侃“原来前帖是铺垫”，一边认真讨论电车带来的情绪价值、生活方式变化，以及“买车到底值不值”这种长期争议话题。帖子有趣的地方不只是炫车，而是折射出当代年轻家庭在消费、收入、伴侣关系和科技品牌认同上的真实心态。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1266945</guid>
+      <pubDate>Wed, 23 Dec 2026 06:06:00 GMT</pubDate>
+      <author>clacf</author>
     </item>
     <item>
-      <title>[🔥 全站热门] 黑五订购的 Google AI Pro 突然被退款了</title>
-      <link>https://www.v2ex.com/t/1266707</link>
-      <description>多位用户反馈，黑五期间订购的 Google AI Pro 被突然退款，但账号和其他 Google 服务暂未受影响，引发“谷歌是否在秋后算账”的讨论。评论区一边有人调侃“白嫖成功”，另一边则有人提到去年也出现过类似情况，怀疑这是 Google 对低价订阅、区域定价或风控策略的回滚操作。帖子值得关注的点在于，它折射出海外互联网订阅服务在促销、风控与用户信任之间的微妙博弈，也让人重新思考数字订阅权益到底稳不稳定。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266707</guid>
-      <pubDate>Tue, 22 Dec 2026 09:01:00 GMT</pubDate>
-      <author>280303</author>
+      <title>[🔥 全站热门] 6.3Astra 你们都用哪个推理档位？</title>
+      <link>https://www.v2ex.com/t/1267137</link>
+      <description>帖子围绕 Astra 6.3 的不同推理档位展开，讨论焦点并不只是“选哪个”，而是速度、质量、额度消耗之间的现实权衡。多数用户倾向 medium 或 persistent，认为高档位容易“过度设计”且额度消耗明显；也有人追求 ultra + fast 的极致体验。评论里还延伸到官方额度缩水、模型切换、plus 用户资源限制等话题，折射出当前 AI 工具使用中“性能焦虑”和“配额焦虑”并存的真实状态，对想优化日常 AI 使用策略的人很有参考价值。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267137</guid>
+      <pubDate>Thu, 24 Dec 2026 01:19:00 GMT</pubDate>
+      <author>chillwind</author>
     </item>
     <item>
-      <title>[🔥 全站热门] 相亲对象说我不会来事</title>
-      <link>https://www.v2ex.com/t/1266868</link>
-      <description>楼主用一种近乎“失控日记”的方式，讲述自己在工作压力、父母催婚、沉迷游戏和相亲之间的混乱状态。相亲对象评价他“不会来事”，表面是在说情商，实际折射的是成年人社交里对“主动、暧昧、情绪价值”和消费姿态的默认期待。评论区一边调侃“开房”“加速”，一边也有人指出如今相亲话术早已升级，讨论逐渐从男女关系转向当代年轻人的疲惫、社交钝感与关系博弈。帖子有种粗粝但真实的观察感。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266868</guid>
-      <pubDate>Wed, 23 Dec 2026 02:41:00 GMT</pubDate>
-      <author>chunqiuyiyu</author>
+      <title>[🔥 全站热门] 每天看广告领取「汽水音乐」的穷鬼 VIP，好屈辱</title>
+      <link>https://www.v2ex.com/t/1267133</link>
+      <description>帖子表面在吐槽“每天看广告换汽水音乐 VIP”的屈辱感，实际折射的是国内流媒体会员体系下的“穷鬼经济学”：用户一边不愿为多个音乐平台重复付费，一边又不断研究各种薅会员的方法。从移动网龄、支付宝积分、微信支付活动，到 YouTube Music、Spotify 改版与 MITM 技巧，评论区像一份民间会员生存指南，也展现出广告换权益机制如何逐渐“加码”，让用户在时间、尊严和付费之间反复权衡。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267133</guid>
+      <pubDate>Thu, 24 Dec 2026 01:03:00 GMT</pubDate>
+      <author>liuidetmks</author>
     </item>
     <item>
-      <title>[🔥 全站热门] $99 年付 google pro 居然被退款了</title>
-      <link>https://www.v2ex.com/t/1266705</link>
-      <description>用户讨论 Google One/AI Pro 的“$99 年付套餐被系统退款”现象，楼主称自己正常使用、额度长期剩余，却仍遭退款，引发大量订阅用户焦虑。评论里有人怀疑与 IP 纯净度、代理环境、礼品卡支付或 Google 风控升级有关，也有人推测是计费系统误判导致批量退款。帖子价值在于，它折射出 Google 对跨区订阅、支付方式和账号风控的不透明机制，尤其对依赖低价区订阅服务的用户具有现实参考意义。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266705</guid>
-      <pubDate>Tue, 22 Dec 2026 08:59:00 GMT</pubDate>
-      <author>Yum097</author>
+      <title>[🔥 全站热门] 人一定要上班？</title>
+      <link>https://www.v2ex.com/t/1266943</link>
+      <description>这帖围绕“人为什么必须上班”展开，核心矛盾并不只是钱，而是安全感、消费欲望、年龄焦虑与社会角色绑定。有人认为只要降低欲望、靠理财覆盖开销就能停下来，也有人指出房贷、婚姻和“由奢入俭难”让多数人根本无法退出职场。讨论里还能看到程序员群体对35岁危机、AI替代和“不卷即淘汰”的隐忧。帖子值得看之处在于，它把“工作”从谋生问题延伸到了价值观选择：到底是继续卷，还是接受低欲望生活。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1266943</guid>
+      <pubDate>Wed, 23 Dec 2026 06:05:00 GMT</pubDate>
+      <author>cocong</author>
     </item>
     <item>
-      <title>[🔥 全站热门] [XLLM 福利] 新人免费领 ￥6，国模自部署无限制无道德无审查模型!</title>
-      <link>https://www.v2ex.com/t/1266774</link>
-      <description>帖子围绕 XLLM 的拉新活动展开，主打“免费领 6 元额度”“国模自部署”“无限制、无审查”等卖点，吸引大量 V2EX 用户现场注册领取。评论区几乎变成实时发码与体验反馈现场，能直观看到产品运营方式与社区传播路径。有用户特别提到控制台响应速度优秀，也有人关注模型分类与“破甲模型”等敏感能力，侧面反映当前 AI 平台在“开放性”“审核边界”和使用体验上的竞争焦点。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266774</guid>
-      <pubDate>Tue, 22 Dec 2026 13:39:00 GMT</pubDate>
-      <author>happyfool0214</author>
+      <title>[🔥 全站热门] 请不要在开源你那破代码了</title>
+      <link>https://www.v2ex.com/t/1267081</link>
+      <description>帖子借“请不要开源你那破代码”这一情绪化标题，集中吐槽 AI 生成项目大量涌入 GitHub 后带来的“代码垃圾化”现象。讨论核心并不只是代码质量，而是开源的意义是否正在被 AI 重构：有人认为低质量仓库污染生态、缺乏维护价值；也有人强调开源本就是个人自由，哪怕只是半成品也有再利用价值。评论区对“AI slop”“GitHub 华强北化”等现象的调侃尤其犀利，折射出开发者对 AI 编程时代信噪比失衡、原创性稀释与工具链变化的复杂情绪。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267081</guid>
+      <pubDate>Wed, 23 Dec 2026 12:50:00 GMT</pubDate>
+      <author>draguo</author>
     </item>
     <item>
-      <title>[🔥 全站热门] 90-94 年出生，没结婚的人还有可能结婚吗</title>
-      <link>https://www.v2ex.com/t/1266717</link>
-      <description>这帖表面在问“90-94 年出生还能不能结婚”，实际讨论的是一线城市婚恋结构变化：晚婚正在常态化，但年龄焦虑、择偶市场现实、生育窗口和“是否还愿意进入婚姻”之间的矛盾越来越尖锐。评论区既有“行动起来还有机会”的现实派，也有“不婚更舒服”的主动单身派，还有用日本和国内数据推演终生未婚率的统计视角。能看到当代都市青年对婚姻从“人生必选项”转向“高成本选择”的集体心态变化。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266717</guid>
-      <pubDate>Tue, 22 Dec 2026 09:34:00 GMT</pubDate>
-      <author>laodao</author>
+      <title>[🔥 全站热门] 看水果推广有感，现在的水果怎么全是纯甜的，没商家考虑种点酸甜口的吗？</title>
+      <link>https://www.v2ex.com/t/1267149</link>
+      <description>楼主吐槽如今水果越来越“齁甜”，怀念过去那种层次更丰富的酸甜口感，引发了一场关于消费偏好与农业商业化的讨论。评论区一边认为“市场早已投票”，纯甜水果更容易卖、更稳定；另一边则指出酸甜党并不小众，只是供应链和推广更偏向高糖品种。还有人提到脱酸剂、品种改良、阳光玫瑰等案例，折射出当代水果产业从“风味多样性”向“标准化甜度”的演变。帖子有意思的地方在于，它讨论的不只是水果口味，而是消费主义如何塑造日常食物。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267149</guid>
+      <pubDate>Thu, 24 Dec 2026 01:44:00 GMT</pubDate>
+      <author>zoyao</author>
     </item>
     <item>
-      <title>[🔥 全站热门] 这次 115 只需 1800 就能开通长期高级会员</title>
-      <link>https://www.v2ex.com/t/1266830</link>
-      <description>帖子围绕 115 推出的“长期高级会员”优惠展开，核心争议不只是价格，而是长期价值与平台风险的权衡。有人因剩余会员年限不同，最低可 900 元续终身，也有人需 1800～2000 元，引发“定价算法”讨论。评论里更深入的话题集中在 115 的真实用途：家庭影视库、超大容量备份、API 与外网播放体验，以及“孤本资源”“长期会员封号”等灰色风险。对想搭建 NAS 替代方案、影音库或长期云存储的人，这帖提供了大量真实使用经验与踩坑预警。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266830</guid>
-      <pubDate>Wed, 23 Dec 2026 01:33:00 GMT</pubDate>
-      <author>oldManNewThought</author>
+      <title>[🔥 全站热门] Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？</title>
+      <link>https://www.v2ex.com/t/1267144</link>
+      <description>帖子围绕 Gemini4 Neon 与 GPT6.3 Astra 的代码能力展开，讨论已经从“谁更强”演变成“如何协同使用”。多数人认为两者在不同语言和场景下各有优势：Neon 更适合大工程规划、方案生成与快速实现，Astra 在 Rust、TypeScript 等场景下稳定性和一次编译通过率更高。评论区还延伸出一套多模型协作工作流，包括“一个生成、一个审查、再交叉复核”的实践，以及通过 orca、Cindy 等工具共享项目目录的工程化玩法，对 AI 编程重度用户很有参考价值。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267144</guid>
+      <pubDate>Thu, 24 Dec 2026 01:36:00 GMT</pubDate>
+      <author>Strive123456</author>
     </item>
     <item>
-      <title>[🔥 全站热门] 阔直板，这种手机形态会火吗？</title>
-      <link>https://www.v2ex.com/t/1266855</link>
-      <description>帖子围绕“阔直板”手机是否会成为下一代主流形态展开激烈讨论。有人认为它本质上是手机行业在直板、折叠之后的新一轮差异化尝试，核心问题不在硬件，而在软件排版适配与内容显示效率；也有人指出，阔屏虽然满足“小平板”需求、提升握持体验，但会牺牲纵向内容区，天然不如传统长条机高效。评论里既有对华为带动新形态成功的认可，也有对“短暂新鲜感”“高价低实用”的质疑，折射出手机创新进入审美疲劳时代后的行业焦虑。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266855</guid>
-      <pubDate>Wed, 23 Dec 2026 02:16:00 GMT</pubDate>
-      <author>jacketma</author>
+      <title>[🔥 全站热门] 115 会员上传大量文件会封号</title>
+      <link>https://www.v2ex.com/t/1266937</link>
+      <description>一位 115 网盘长期会员称，自己上传大量“孤本”文件后被连续限制甚至封号：第一次约 6TB，第二次仅上传 5GB 即再次触发限制。讨论焦点不只是“容量大小”，而是平台似乎会对缺乏重复资源、无法复用去重的私人内容进行风控。评论区因此延伸出对网盘商业模式、存储成本、数据安全和“个人备份是否可信”的讨论。对于把网盘当长期冷备份、数据库仓库或私人媒体库的人，这个帖子很有警示意义。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1266937</guid>
+      <pubDate>Wed, 23 Dec 2026 05:49:00 GMT</pubDate>
+      <author>microscopec</author>
     </item>
     <item>
-      <title>[🔥 全站热门] 今年你换手机了吗？</title>
-      <link>https://www.v2ex.com/t/1266857</link>
-      <description>这帖集中反映了 2025 年手机市场的一个明显趋势：多数人不再为“性能升级”买单，而是围绕续航、价格和使用周期做更务实的决策。有人首发旗舰后直言“体验提升最小”，更多人则选择换电池、买二手机或继续坚持旧机型；双持安卓+iPhone、为了办公备机也成了常态。讨论里还能看到国产旗舰、华为生态限制、苹果挤牙膏等真实体验，对想换机的人很有参考价值，也折射出消费趋于谨慎的大环境。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266857</guid>
-      <pubDate>Wed, 23 Dec 2026 02:20:00 GMT</pubDate>
-      <author>JaneHan</author>
+      <title>[🎨 分享创造] 我的播放器 Vivid Player 现在支持 macOS 了，送波码，欢迎取用</title>
+      <link>https://www.v2ex.com/t/1267241</link>
+      <description>开发者发布播放器 Vivid Player 的 macOS 版本，并在 V2EX 发放多组兑换码供用户领取体验。帖子主要用于新版本宣传和福利发放，吸引了不少用户前来尝试与反馈。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267241</guid>
+      <pubDate>Thu, 24 Dec 2026 04:55:00 GMT</pubDate>
+      <author>hahahabro</author>
     </item>
     <item>
-      <title>[🎨 分享创造] 做了个换发型换五官的 app 上架后曝光量为 0</title>
-      <link>https://www.v2ex.com/t/1266877</link>
-      <description>楼主开发了一款可“换发型、换五官”的 AI 相机应用“水分月相机”，目前仅上线小米应用商店，但上架后几乎没有曝光和流量。帖中分享了独立开发 AI 应用在国内推广困难的经历，并对市场需求和后续方向感到迷茫。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266877</guid>
-      <pubDate>Wed, 23 Dec 2026 02:56:00 GMT</pubDate>
-      <author>webhub123</author>
+      <title>[🎨 分享创造] 开源了一个 WSL2 远程 MCP 桥接方案：让 Gemini 桌面端/手机端零 API 费直连本机 WSL2 与内网软路由</title>
+      <link>https://www.v2ex.com/t/1267191</link>
+      <description>作者开源了一个基于 WSL2 的远程 MCP 桥接方案，可让 Gemini 网页端、Windows 桌面端及手机 App 无需额外 API 费用，直接访问本机 WSL2 与内网软路由。方案重点是绕开 Windows PowerShell，实现更原生的远程连接体验。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267191</guid>
+      <pubDate>Thu, 24 Dec 2026 03:01:00 GMT</pubDate>
+      <author>cqkking</author>
     </item>
     <item>
-      <title>[🎨 分享创造] 我做了一款 macOS 上的快速预览工具 Peeka，直接按空格预览大多数的文件类型（送 20 份 Pro）</title>
-      <link>https://www.v2ex.com/t/1266921</link>
-      <description>作者发布了一款 macOS 快速预览工具 Peeka，可通过空格键快速预览多种文件类型，类似系统 Quick Look 的增强版，并在帖子中发放 20 份 Pro 兑换码供用户体验和反馈。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266921</guid>
-      <pubDate>Wed, 23 Dec 2026 04:33:00 GMT</pubDate>
-      <author>ZTfer</author>
+      <title>[🎨 分享创造] 赶在圣诞前，为了烧 token 做了个网页小游戏平台「火花」，欢迎体验</title>
+      <link>https://www.v2ex.com/t/1267240</link>
+      <description>帖子作者在圣诞前上线了一个名为「火花」的网页小游戏平台，主要用于尝试和消耗 AI token，邀请 V2EX 用户体验与反馈。讨论可能围绕 AI 生成游戏、网页小游戏创作、产品玩法设计、技术实现以及 token 成本与娱乐性的平衡展开。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267240</guid>
+      <pubDate>Thu, 24 Dec 2026 04:46:00 GMT</pubDate>
+      <author>Charbo</author>
     </item>
     <item>
-      <title>[🎨 分享创造] 一个关于造物主的推论：如果世界是造出来提取智慧的</title>
-      <link>https://www.v2ex.com/t/1266871</link>
-      <description>帖子提出一种“造物主提取智慧”的设想：世界或许是被创造出来用于探索与收集知识，人类和 AI 都只是其中的中间层。讨论进一步延伸到 AGI 是否会取代人类、知识是否只是对既有规则的探索，以及宇宙是否本身就是一种信息处理系统。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266871</guid>
-      <pubDate>Wed, 23 Dec 2026 02:47:00 GMT</pubDate>
-      <author>l764191074537</author>
+      <title>[🎨 分享创造] 做了个 iPhone 相册 App，想从随机翻到的一张合影，找回那天还拍了什么</title>
+      <link>https://www.v2ex.com/t/1267236</link>
+      <description>作者开发了一款 iPhone 相册 App，希望解决“从一张旧合影回溯当天所有照片”的需求。帖子可能会介绍应用的时间轴、智能关联或回忆浏览功能，并讨论 iOS 相册体验、照片整理习惯、隐私权限以及独立开发过程等话题。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267236</guid>
+      <pubDate>Thu, 24 Dec 2026 04:18:00 GMT</pubDate>
+      <author>c501237277</author>
     </item>
     <item>
-      <title>[🎨 分享创造] [iOS] 有迹 CuePhoto：AI 给照片打关键词，写进系统相册离线可搜，1 月 1 日前兑换码送 3 个月 Pro</title>
-      <link>https://www.v2ex.com/t/1266896</link>
-      <description>开发者发布 iOS 应用“有迹 CuePhoto”，主打通过 AI 为照片自动生成关键词并写入系统相册，实现离线搜索。帖子提到 1 月 1 日前可使用兑换码领取 3 个月 Pro 会员，吸引用户体验与反馈。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266896</guid>
-      <pubDate>Wed, 23 Dec 2026 03:24:00 GMT</pubDate>
-      <author>terryso</author>
+      <title>[🎨 分享创造] [真实经验分享] 我做了一个 1w+用户的 AI 图像/视频在线生成平台</title>
+      <link>https://www.v2ex.com/t/1267233</link>
+      <description>作者分享搭建一个拥有 1 万以上用户的 AI 图像与视频在线生成平台的真实经历，可能涉及产品定位、技术实现、模型接入、用户增长、运营推广、成本控制以及商业化探索等内容，并讨论 AI 内容生成平台在当前市场中的机会与挑战。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267233</guid>
+      <pubDate>Thu, 24 Dec 2026 04:09:00 GMT</pubDate>
+      <author>LastLighter</author>
     </item>
     <item>
-      <title>[🎨 分享创造] 我用自己做的 AI + Rime 输入法写了 34.4 万字，把 macOS / Windows / Android 三端正式版全发了</title>
-      <link>https://www.v2ex.com/t/1266917</link>
-      <description>作者基于自研 AI 与 Rime 输入法，累计完成 34.4 万字内容创作，并同步发布 macOS、Windows、Android 三端正式版。帖子可能围绕输入法与 AI 的结合方式、跨平台开发经验、中文输入效率提升，以及实际写作场景中的使用体验展开讨论。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266917</guid>
-      <pubDate>Wed, 23 Dec 2026 04:27:00 GMT</pubDate>
-      <author>submartingale</author>
+      <title>[🎨 分享创造] 做了个免安装网页 3D 单人开放世界 ARPG《烬冕纪元：苍穹王座》（带云存档与跨服交易所），欢迎试玩！</title>
+      <link>https://www.v2ex.com/t/1267229</link>
+      <description>帖子作者发布了一款免安装、可在网页直接游玩的3D单人开放世界ARPG《烬冕纪元：苍穹王座》，支持云存档与跨服交易所等功能，邀请V2EX用户试玩体验。讨论可能围绕网页端3D性能、游戏玩法、美术风格、技术实现以及玩家反馈展开。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267229</guid>
+      <pubDate>Thu, 24 Dec 2026 03:59:00 GMT</pubDate>
+      <author>lukaktus6768</author>
     </item>
     <item>
-      <title>[🎨 分享创造] 开源一个纯 Python 零依赖的后区块链协议 AetherWeave v3.0：O(1) 全息折叠、768-bit 零知识、4ms 双花毒丸 + AI Agent MCP 微支付</title>
-      <link>https://www.v2ex.com/t/1266913</link>
-      <description>帖子介绍了一个名为 AetherWeave v3.0 的开源“后区块链协议”，强调纯 Python、零依赖实现，并主打 O(1) 全息折叠、768-bit 零知识证明、4ms 双花防护机制及 AI Agent MCP 微支付等特性。讨论可能围绕其技术可行性、性能真实性、应用场景以及与传统区块链方案的差异展开。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266913</guid>
-      <pubDate>Wed, 23 Dec 2026 04:11:00 GMT</pubDate>
-      <author>linyuAI</author>
+      <title>[🎨 分享创造] 分享自己做的 GitView：基于 Rust 和 SQLite 的只读 Git 网站（难产好多年，还好有 AI）</title>
+      <link>https://www.v2ex.com/t/1267222</link>
+      <description>作者分享自制项目 GitView：一个基于 Rust 与 SQLite 实现的只读 Git 网站，用于浏览仓库与代码内容。项目断断续续开发多年，近期借助 AI 工具加速完成。帖子可能涉及技术选型、架构实现、性能体验，以及 AI 在个人开发中的实际作用。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267222</guid>
+      <pubDate>Thu, 24 Dec 2026 03:43:00 GMT</pubDate>
+      <author>gz222</author>
     </item>
     <item>
-      <title>[🎨 分享创造] AgyProxy 使用一周技术复盘：整理了 Win/Mac/ Linux 端 Antigravity 局部代理最常见的 5 个坑</title>
-      <link>https://www.v2ex.com/t/1266900</link>
-      <description>帖子分享了作者使用 AgyProxy 一周后的技术复盘，重点整理 Antigravity 在 Windows、macOS 与 Linux 上进行局部代理配置时最常见的 5 类问题，包括网络规则、系统兼容性、DNS、端口转发及应用接管等，并给出排查与解决思路。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266900</guid>
-      <pubDate>Wed, 23 Dec 2026 03:35:00 GMT</pubDate>
-      <author>luckhubdev</author>
+      <title>[🎨 分享创造] Agent 德州竞技场，让 Agent 当你的德州扑克代理人</title>
+      <link>https://www.v2ex.com/t/1267213</link>
+      <description>帖子介绍一个“Agent 德州竞技场”项目，用户可让 AI Agent 作为自己的德州扑克代理人参与对局。内容可能围绕多智能体博弈、策略训练、自动决策、AI 对战体验，以及 LLM 在游戏竞技与娱乐场景中的应用展开讨论。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267213</guid>
+      <pubDate>Thu, 24 Dec 2026 03:29:00 GMT</pubDate>
+      <author>ender666</author>
     </item>
     <item>
-      <title>[🎨 分享创造] 用 6.3 重构了一个我原创的棋盘游戏 quadwit elite</title>
-      <link>https://www.v2ex.com/t/1266888</link>
-      <description>作者使用 6.3 版本对自己原创的棋盘游戏「quadwit elite」进行了重构，可能涉及规则优化、界面改版、AI 对战、性能提升或代码架构调整等内容。帖子大概率会展示游戏玩法、开发思路以及重构后的体验变化，并与社区交流设计与实现细节。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266888</guid>
-      <pubDate>Wed, 23 Dec 2026 03:10:00 GMT</pubDate>
-      <author>T800ai</author>
+      <title>[🎨 分享创造] 给反重力桌面端做了个插件，轻松看清 token 消耗以及是如何消耗的🤣</title>
+      <link>https://www.v2ex.com/t/1267205</link>
+      <description>帖子介绍了一个为“反重力”桌面端开发的插件，用于直观查看 token 的消耗情况及具体来源，帮助用户分析不同操作、对话或模型调用带来的开销。讨论可能涉及插件实现方式、使用体验、成本优化以及 AI 工具的 token 管理问题。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267205</guid>
+      <pubDate>Thu, 24 Dec 2026 03:21:00 GMT</pubDate>
+      <author>MajestySolor</author>
     </item>
     <item>
-      <title>[🎨 分享创造] 写了一个管理 github/gitlab 的 star/fork 的浏览器插件，数据自己管理，个人认为还是挺好看的</title>
-      <link>https://www.v2ex.com/t/1266883</link>
-      <description>作者分享了一款用于管理 GitHub/GitLab Star 与 Fork 项目的浏览器插件，强调数据本地或自主可控，并展示了较为美观的界面设计。帖子可能围绕插件功能、收藏项目整理体验、隐私管理方式以及界面交互等内容展开讨论。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266883</guid>
-      <pubDate>Wed, 23 Dec 2026 03:03:00 GMT</pubDate>
-      <author>ylsc633</author>
+      <title>[🎨 分享创造] 我用剪纸做了一本能玩的《山海图》</title>
+      <link>https://www.v2ex.com/t/1267187</link>
+      <description>楼主分享自己用传统剪纸工艺制作的一本可互动的《山海图》，将《山海经》元素与机关、翻页或立体结构结合，呈现兼具艺术性与可玩性的手工作品。帖子可能围绕制作过程、设计灵感、材料工艺以及传统文化创意表达展开讨论。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267187</guid>
+      <pubDate>Thu, 24 Dec 2026 02:56:00 GMT</pubDate>
+      <author>westfall</author>
     </item>
     <item>
-      <title>[🎨 分享创造] 做了一个免费免注册的 1v1 匿名纯文字聊天站 Two Strangers，配对后给一个共同开场问题破冰</title>
-      <link>https://www.v2ex.com/t/1266874</link>
-      <description>作者开发了一个免费、免注册的匿名 1v1 纯文字聊天网站 Two Strangers，用户进入后可随机匹配陌生人，并通过系统提供的共同开场问题进行破冰交流。帖子可能围绕匿名社交体验、产品设计思路、匹配机制及用户反馈展开讨论。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266874</guid>
-      <pubDate>Wed, 23 Dec 2026 02:53:00 GMT</pubDate>
-      <author>baoyashishui</author>
+      <title>[💡 奇思妙想] 请教个关于草莓的问题</title>
+      <link>https://www.v2ex.com/t/1266944</link>
+      <description>楼主请教为什么现在草莓多在冬季上市，和自己印象中“夏天吃草莓”不太一致。帖子围绕草莓种植季节、大棚栽培、反季节水果以及运输储存等因素展开讨论。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1266944</guid>
+      <pubDate>Wed, 23 Dec 2026 06:06:00 GMT</pubDate>
+      <author>humbleman</author>
     </item>
     <item>
-      <title>[💡 奇思妙想] 如何把一些小文件整合 这样的话复制写入读取是不是就很快</title>
-      <link>https://www.v2ex.com/t/1266360</link>
-      <description>楼主想把大量小文件整合到一个较大的文件或容器中，以减少复制、写入和读取时的性能损耗，询问这种做法是否能提升读写速度，以及是否有合适的实现方式。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266360</guid>
-      <pubDate>Mon, 21 Dec 2026 08:24:00 GMT</pubDate>
-      <author>dsggnbsp</author>
+      <title>[💡 奇思妙想] 人类是不是不能阻止 AI 继续进化？</title>
+      <link>https://www.v2ex.com/t/1266984</link>
+      <description>帖子围绕“人类是否还能阻止 AI 持续进化”展开讨论，关注大模型能力快速提升后带来的失控风险、伦理问题以及行业领袖对 AI 威胁的表态是否带有商业目的，整体偏向对未来 AI 发展的担忧与质疑。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1266984</guid>
+      <pubDate>Wed, 23 Dec 2026 07:33:00 GMT</pubDate>
+      <author>zzzzero</author>
     </item>
     <item>
-      <title>[👨‍💻 程序员] 看到这张图该怎么形容呢，曾经让我们引以为傲的职业说没就没了。</title>
-      <link>https://www.v2ex.com/t/1266879</link>
-      <description>帖子围绕一张“AI替代职业概率”图片展开，感叹程序员等曾被视为高门槛、令人自豪的职业，如今也面临被AI取代的焦虑。大家讨论不同开发岗位的风险差异，以及未来几年职业安全感的问题。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266879</guid>
-      <pubDate>Wed, 23 Dec 2026 02:58:00 GMT</pubDate>
-      <author>dudubaba</author>
+      <title>[👨‍💻 程序员] 看来我平时开发习惯给账密字段套多一层加密还是有道理的</title>
+      <link>https://www.v2ex.com/t/1267231</link>
+      <description>楼主认为在 HTTPS 之外，对账号密码字段再做一层额外加密是有意义的，尤其能降低中间人截获明文密码的风险。评论区则围绕“额外加密是否真正提升安全性”展开争论。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267231</guid>
+      <pubDate>Thu, 24 Dec 2026 04:05:00 GMT</pubDate>
+      <author>SoulFlame</author>
     </item>
     <item>
-      <title>[👨‍💻 程序员] 是我没找到，还是真的没有一款 Surge + Proxyman 的合体工具？</title>
-      <link>https://www.v2ex.com/t/1266873</link>
-      <description>楼主询问是否存在兼具 Surge 的代理分流能力与 Proxyman 抓包调试能力的一体化工具。讨论认为 Surge 已转向代理定位，抓包与分流需求用户重叠较少，加上维护成本高、兼容问题频繁，因此市场上缺少成熟“合体工具”。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266873</guid>
-      <pubDate>Wed, 23 Dec 2026 02:51:00 GMT</pubDate>
-      <author>Jason168</author>
+      <title>[👨‍💻 程序员] 浙大孙俊涵自宣称解决了 jepa 10 后公开了 intack-zero 的演示视频，这对具身智能意味着什么？</title>
+      <link>https://www.v2ex.com/t/1267150</link>
+      <description>帖子讨论浙大孙俊涵发布“INTACT-Zero”演示视频，并宣称已解决 JEPA 相关问题。支持者认为其以约 1800 万参数实现复杂机器人操作，可能改变具身智能路线，甚至具备里程碑意义；也有人认为目前仍缺论文、代码和可验证结果。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267150</guid>
+      <pubDate>Thu, 24 Dec 2026 01:48:00 GMT</pubDate>
+      <author>liuluxu1989</author>
     </item>
     <item>
-      <title>[👨‍💻 程序员] 感觉软件快到头了，有开始搞硬件的吗？</title>
-      <link>https://www.v2ex.com/t/1266922</link>
-      <description>帖子讨论“软件行业是否已接近瓶颈，是否应转向硬件方向”。不少人认为 AI 已快速渗透软件开发，开始思考硬件、固件、电气化等领域的机会，但也有人认为硬件同样会被 AI 自动化，传统技术壁垒正在减弱。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266922</guid>
-      <pubDate>Wed, 23 Dec 2026 04:34:00 GMT</pubDate>
-      <author>tinywind</author>
+      <title>[👨‍💻 程序员] V 佬们，有个 idea，我想克隆我一朋友，我有聊天记录和它的语音该怎么操作</title>
+      <link>https://www.v2ex.com/t/1267215</link>
+      <description>楼主想基于朋友的聊天记录和语音做“数字分身”，受短视频中语音克隆+聊天机器人案例启发，询问具体实现方案。讨论涉及语音克隆、聊天记录导出、接入 QQ 机器人等技术路径，同时也引发对法律与合规风险的担忧。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267215</guid>
+      <pubDate>Thu, 24 Dec 2026 03:32:00 GMT</pubDate>
+      <author>coderMonkey</author>
     </item>
     <item>
-      <title>[👨‍💻 程序员] skydive 有感而发</title>
-      <link>https://www.v2ex.com/t/1266887</link>
-      <description>帖子围绕“skydive”引发对 AI 未来发展的感想，核心观点认为随着算力、模型与 token 成本持续下降，AI 将逐渐普及，形成“全民 AI”趋势，并进一步推动基于大模型的应用与机器人产业发展。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266887</guid>
-      <pubDate>Wed, 23 Dec 2026 03:10:00 GMT</pubDate>
-      <author>xiaowangdegushi</author>
+      <title>[👨‍💻 程序员] TIBO 最近怎么不送重置卡了？</title>
+      <link>https://www.v2ex.com/t/1267179</link>
+      <description>用户讨论 TIBO 最近不再频繁发“重置卡”，猜测平台已从拉新转向提升付费转化。大量评论围绕 astra 6.3、Gemini、codex 等模型额度变化展开，部分用户认为额度缩水、性价比下降，也有人表示不开 fast 模式后额度仍够用，并期待圣诞节再发重置福利。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267179</guid>
+      <pubDate>Thu, 24 Dec 2026 02:37:00 GMT</pubDate>
+      <author>TirionHo</author>
     </item>
     <item>
-      <title>[👨‍💻 程序员] 我搞的这一套网络链接，基本上随时随地开发了，速度也很快</title>
-      <link>https://www.v2ex.com/t/1266864</link>
-      <description>楼主分享了一套可实现“随时随地开发”的网络连接方案，重点在于远程访问稳定、延迟低、开发体验接近本地环境。方案中涉及 Tailscale 与国内中转节点，通过优化链路来提升访问速度与使用流畅度。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266864</guid>
-      <pubDate>Wed, 23 Dec 2026 02:33:00 GMT</pubDate>
-      <author>FreshOldMan</author>
+      <title>[👨‍💻 程序员] 圣诞帽 is all you need</title>
+      <link>https://www.v2ex.com/t/1267153</link>
+      <description>帖子围绕“圣诞帽”主题展开，作者分享了给头像或界面添加圣诞帽的小工具/创意，引发网友体验和二次开发兴趣。整体氛围轻松欢乐，带有浓厚节日气息，不少人表示已经开始使用。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267153</guid>
+      <pubDate>Thu, 24 Dec 2026 01:54:00 GMT</pubDate>
+      <author>FloatingLeaves</author>
     </item>
     <item>
-      <title>[👨‍💻 程序员] 协会喊话：别再抱幻想！美 MATCH 法案落地，国产芯片能否突破？</title>
-      <link>https://www.v2ex.com/t/1266916</link>
-      <description>帖子围绕美国推动 MATCH 法案展开，讨论其对中国半导体产业链和国产芯片发展的影响。作者认为外部技术封锁正在持续加码，国产替代已无退路，重点关注光刻机、EDA 等关键环节能否实现真正突破。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266916</guid>
-      <pubDate>Wed, 23 Dec 2026 04:15:00 GMT</pubDate>
-      <author>gmsecnn</author>
+      <title>[👨‍💻 程序员] 不知道还有多少人写博客读博客，做了一个独立博客阅读器 TelaRead，请大家提建议</title>
+      <link>https://www.v2ex.com/t/1267124</link>
+      <description>楼主感慨如今写博客、读博客的人似乎变少，因此开发了独立博客阅读器 TelaRead，希望聚合和改善独立博客的阅读体验，并邀请 V2EX 用户试用、提出建议与反馈，交流博客生态相关话题。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267124</guid>
+      <pubDate>Wed, 23 Dec 2026 23:28:00 GMT</pubDate>
+      <author>hutusi</author>
     </item>
     <item>
-      <title>[👨‍💻 程序员] [gpt6.3-astra 给力] 主流数据库的 mysql 兼容性， wodenbase 如何做到排名第一</title>
-      <link>https://www.v2ex.com/t/1266880</link>
-      <description>帖子讨论 Wodenbase 在主流数据库 MySQL 兼容性测试中的表现，作者认为其在兼容性排名中取得第一，体现了产品在 SQL 语法、生态适配及迁移能力上的优势，并借助 gpt6.3-astra 展示相关结果与分析。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266880</guid>
-      <pubDate>Wed, 23 Dec 2026 03:01:00 GMT</pubDate>
-      <author>zlw14270</author>
+      <title>[👨‍💻 程序员] 送百元 token 咯，庆祝我的独立开发产品完成</title>
+      <link>https://www.v2ex.com/t/1267194</link>
+      <description>作者发帖庆祝自己的独立开发产品顺利完成，并以赠送百元 token 的方式回馈社区用户，借此分享上线喜悦、吸引体验与交流，也向 V2EX 社区表达感谢与新年祝福。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267194</guid>
+      <pubDate>Thu, 24 Dec 2026 03:04:00 GMT</pubDate>
+      <author>doujiangjiyaozha</author>
     </item>
     <item>
-      <title>[👨‍💻 程序员] 来让你的 AI 给你一份真正的年终总结吧！</title>
-      <link>https://www.v2ex.com/t/1266861</link>
-      <description>帖子介绍了一个利用 AI 自动生成“真正的年终总结”的想法或工具，强调相比模板化汇报，更希望通过 AI 整理个人一年的工作、成长与成果，帮助用户生成更完整、更有表达力的总结内容。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266861</guid>
-      <pubDate>Wed, 23 Dec 2026 02:29:00 GMT</pubDate>
-      <author>solxnp</author>
+      <title>[👨‍💻 程序员] 提醒一下，明天下午 4 点 claude reset 过期，后台下午 1 点 codex reset 过期</title>
+      <link>https://www.v2ex.com/t/1267161</link>
+      <description>帖子提醒用户注意相关服务的重置时间：Claude 将于明天下午 4 点 reset 过期，后台 Codex 则在下午 1 点 reset 过期，意在提醒仍在使用相关额度或账号的用户提前安排使用计划。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267161</guid>
+      <pubDate>Thu, 24 Dec 2026 02:09:00 GMT</pubDate>
+      <author>tab16360</author>
     </item>
     <item>
-      <title>[👨‍💻 程序员] 给独立站加 苹果授权登录 功能，除了注册为开发者，交钱外，需要买一个苹果硬件来完成注册/交费 这 2 步吗？</title>
-      <link>https://www.v2ex.com/t/1266923</link>
-      <description>帖子讨论为独立站接入“使用 Apple 登录”功能时，是否除了注册 Apple 开发者账号并支付年费外，还必须购买 iPhone、Mac 等苹果设备才能完成实名认证、开发者注册或支付流程。可能涉及不同平台的操作限制、账号验证方式及最低接入成本。</description>
-      <guid isPermaLink="true">https://www.v2ex.com/t/1266923</guid>
-      <pubDate>Wed, 23 Dec 2026 04:38:00 GMT</pubDate>
-      <author>blackantt</author>
+      <title>[👨‍💻 程序员] [开源] Claude Code 和 Codex 每天给我造几十 G 垃圾，写了个开源工具 DevReaper 专门给 AI 擦屁股 !</title>
+      <link>https://www.v2ex.com/t/1267172</link>
+      <description>作者吐槽 Claude Code、Codex 等 AI 编程工具每天生成大量缓存、日志和临时文件，占用数十 GB 空间，因此开发并开源了 DevReaper，用于自动扫描和清理 AI 开发工具产生的垃圾文件。帖子可能讨论磁盘占用、开发环境维护、AI 工具副作用及清理策略等话题。</description>
+      <guid isPermaLink="true">https://www.v2ex.com/t/1267172</guid>
+      <pubDate>Thu, 24 Dec 2026 02:23:00 GMT</pubDate>
+      <author>415333856</author>
     </item>
   </channel>
 </rss>
